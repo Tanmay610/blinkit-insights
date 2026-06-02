@@ -1,5 +1,4 @@
-# Welcome to your Lovable project
-
+A project by Tanmay Khosla 
 ## Project info
 
 **URL**: https://lovable.dev/projects/fe7f1261-4449-405e-973a-9d62d713faf3
